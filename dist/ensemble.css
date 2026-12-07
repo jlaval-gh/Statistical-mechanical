@@ -1,0 +1,17 @@
+.ensemble-subhead { margin-top: 1.2rem; }
+.ensemble-readings, .ensemble-inputs { display: flex; flex-wrap: wrap; gap: 1rem; }
+.ensemble-readings { margin: .75rem 0; }
+.ensemble-readings > div { flex: 1 1 160px; }
+.ensemble-readings strong, .ensemble-readings b { font-size: 1rem; }
+.ensemble-readings b { color: var(--deep); }
+.ensemble-readings small { display: block; line-height: 1.5; color: var(--muted); }
+.ensemble-settings { border-top: 1px solid var(--rule); margin-top: 1rem; padding-top: .75rem; }
+.ensemble-settings summary { font-weight: 600; cursor: pointer; }
+.ensemble-inputs { margin: .8rem 0; }
+.ensemble-inputs label { display: grid; align-content: start; gap: .3rem; font-size: .85rem; }
+.ensemble-inputs input, .ensemble-inputs select, #ensemble-steps { min-width: 5rem; width: 8rem; font: inherit; }
+#ensemble-steps { display: block; margin-bottom: .7rem; }
+.ensemble-table { width: 100%; overflow-x: auto; }
+.ensemble-table table { border-collapse: collapse; font-size: .85rem; }
+.ensemble-table td, .ensemble-table th { padding: .35rem .7rem .35rem 0; text-align: left; border-bottom: 1px solid var(--rule); }
+.ensemble-inputs[hidden], #ensemble-plot[hidden] { display: none; }

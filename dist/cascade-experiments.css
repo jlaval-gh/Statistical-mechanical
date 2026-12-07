@@ -1,0 +1,34 @@
+.cascade-experiments {
+  padding: clamp(16px, 2.5vw, 28px);
+  margin: 20px 0;
+}
+.cascade-experiments h2 { font-size: clamp(23px, 2.1vw, 30px); }
+.cascade-experiments p { font-size: 14px; line-height: 1.55; }
+.ce-protocol { margin: 6px 0 17px; max-width: 85ch; }
+.ce-setup, .ce-fit { display: flex; flex-wrap: wrap; align-items: flex-end; gap: 12px; }
+.cascade-experiments label { display: grid; gap: 5px; color: var(--ink); font-size: 13px; font-weight: 600; }
+.cascade-experiments input[type=number] { width: 106px; min-height: 36px; }
+.cascade-experiments select { width: auto; max-width: 100%; min-width: 0; }
+.ce-setup { margin-bottom: 8px; }
+.ce-status { color: var(--deep); min-height: 1.5em; }
+.ce-analysis { display: flex; align-items: flex-start; justify-content: space-between; flex-wrap: wrap; gap: 18px; border-top: 1px solid var(--rule); margin-top: 18px; padding-top: 18px; }
+.ce-measure { flex: 1 1 300px; min-width: 0; }
+.ce-measure select { width: max-content; }
+.ce-help { margin: 8px 0 0; max-width: 75ch; }
+.ce-estimate { padding-left: 14px; border-left: 3px solid var(--teal, #147b6a); }
+.ce-estimate span, .ce-estimate small { display: block; color: var(--muted); font-size: 13px; }
+.ce-estimate strong { display: block; font-size: 25px; color: var(--deep); margin: 3px 0; font-variant-numeric: tabular-nums; }
+.cascade-experiments .plot { display: block; width: 100%; height: clamp(220px, 27vw, 320px); margin: 10px 0 2px; }
+.ce-fit input[type=number] { width: 88px; }
+.ce-fit .ce-check { display: inline-flex; align-items: center; gap: 7px; min-height: 36px; }
+.ce-export { margin-left: auto; }
+.ce-notes { border-top: 1px solid var(--rule); margin-top: 18px; padding-top: 14px; }
+.ce-notes summary { font-weight: 600; }
+.ce-notes p { margin-top: 9px; max-width: 85ch; }
+@media (max-width: 650px) {
+  .ce-setup { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); }
+  .ce-setup select, .ce-setup input[type=number] { width: 100%; }
+  .ce-setup button { align-self: end; }
+  .ce-fit { gap: 9px; }
+  .ce-export { margin-left: 0; }
+}

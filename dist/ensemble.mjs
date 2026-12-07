@@ -1,6 +1,6 @@
 import {Surface,scales,statistics} from './simulation.mjs';
-self.onmessage=({data:{model,seed,length}})=>{
- const sizes=[length/4,length/2,length],times=scales(2048),runs=12,curves=[];
+self.onmessage=({data:{model,seed,length,steps=2048}})=>{
+ const sizes=[length/4,length/2,length],times=scales(steps),runs=12,curves=[];
  for(const [j,L] of sizes.entries()){
    const totals=times.map(()=>0);
    for(let run=0;run<runs;run++){

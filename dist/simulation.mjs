@@ -67,16 +67,21 @@ export class Surface {
     if(this.model==='ballistic'&&this.record)this.grains.push([i,h[i],this.time]);
   }
   hop(i,r,t){
-    if(!this.sites[i]||this.sites[r])return;
+    if(!this.sites[i]||this.sites[r])return false;
     this.sites[i]=0;this.sites[r]=1;this.h[i]++;
     this.carIds[r]=this.carIds[i];this.carIds[i]=0;this.hopped[r]=t;
+    return true;
   }
   advanceDrops(k){
+    let lastCrossing=-1;
     for(let j=0;j<k;j++){
       const i=Math.floor(this.rng()*this.length);
-      if(this.model==='traffic')this.hop(i,(i+1)%this.length,this.time+this.partial/this.length);else this.drop(i);
+      if(this.model==='traffic'){
+        if(this.hop(i,(i+1)%this.length,this.time+this.partial/this.length))lastCrossing=i;
+      }else this.drop(i);
       if(++this.partial===this.length){this.partial=0;this.finishSweep();}
     }
+    return lastCrossing;
   }
 }
 export function scales(max,min=1){const a=[];for(let n=min;n<=max;){a.push(n);n=Math.max(n+1,Math.round(n*1.18));}if(a.at(-1)!==max)a.push(max);return a;}
