@@ -1,4 +1,6 @@
 export const sources={
+ beadFilm:['Steve Mould · We Can See Forces Now','The disc-removal game, polarizing glasses, point loading and a force arch over a hopper outlet.','https://www.youtube.com/watch?v=FaxbxdI64UM'],
+ granularOptics:['Daniels, Kollmer & Puckett · Photoelastic force measurements in granular materials','How fringe patterns reveal the contact forces on soft discs.','https://doi.org/10.1063/1.4983049'],
  magnetic:['Rao, Krishnamurthy & Pandit · Magnetic hysteresis','How an imposed magnetic field and the response of a spin system trace a history-dependent loop.','https://doi.org/10.1103/PhysRevB.42.856'],
  branching:['Radicchi et al. · Critical avalanches on networks','Avalanche sizes, durations and scaling relations for branching-like activity on networks.','https://doi.org/10.1103/PhysRevResearch.2.033171'],
  branchsize:['Garcia-Millan, Font-Clos & Corral · Finite-size scaling of survival','Survival to a finite depth for Galton–Watson processes with finite offspring variance.','https://doi.org/10.1103/PhysRevE.91.042122'],

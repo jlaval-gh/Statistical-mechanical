@@ -1,0 +1,25 @@
+.bead-experiments{padding:clamp(16px,2.2vw,25px);margin:16px 0;min-width:0}
+.bead-experiments h2{font-size:clamp(21px,2vw,27px)}
+.bead-experiments p{font-size:14px;line-height:1.5;max-width:77ch;margin:7px 0 12px}
+.bead-experiments .bx-controls{display:flex;align-items:end;flex-wrap:wrap;gap:10px 16px;padding:5px 0}
+.bx-controls label{display:grid;gap:5px;font-size:13px;font-weight:550}
+.bead-experiments .bx-config{font-size:13px;color:var(--muted)}
+.bead-experiments [role=status]{color:var(--deep);min-height:1.4em}
+.bead-experiments [data-bx=results]{padding-top:9px;border-top:1px solid var(--rule)}
+.bead-experiments [data-bx=chart]{display:block;width:100%;margin:10px 0 0}
+.bead-experiments [data-bx=chart] text{font:12px "Instrument Sans",sans-serif;fill:#40565d}
+.bx-legend{display:flex;gap:14px;font-size:13px;margin:8px 0}
+.bx-legend span:first-child{color:#206f65}.bx-legend span:last-child{color:#994527}
+.bx-tables{overflow-x:auto;max-width:100%}
+.bead-experiments table{border-collapse:collapse;font-variant-numeric:tabular-nums;width:100%;margin:8px 0}
+.bead-experiments caption{text-align:left;font-weight:600;padding:2px 0 7px}
+.bead-experiments th,.bead-experiments td{padding:6px;text-align:right;border-bottom:1px solid var(--rule);font-size:13px}
+.bead-experiments th:first-child,.bead-experiments td:first-child{text-align:left;padding-left:0}
+.bead-experiments details{margin:13px 0 0;padding:11px 0 0;border-top:1px solid var(--rule);font-size:14px}
+.bead-experiments details summary{font-weight:600}
+.bead-experiments .bx-export{margin:12px 0 3px}
+.bead-experiments .bx-scaling{margin-top:18px;padding-top:16px;border-top:1px solid var(--rule)}
+.bead-experiments [data-size=plot]{display:block;width:100%;max-width:720px;margin:8px 0}
+.bead-experiments [data-size=plot] text{font:12px "Instrument Sans",sans-serif;fill:#40565d}
+.bead-experiments .bx-scaling input{width:6em;max-width:100%;font:inherit}
+.bead-experiments [data-size=fit]{color:var(--deep);font-weight:600}

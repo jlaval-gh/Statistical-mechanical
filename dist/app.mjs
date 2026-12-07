@@ -1,6 +1,7 @@
 import {renderEnsemble} from './ensemble-view.mjs';
 import {appendEnsembleExport} from './ensemble-fits.mjs';
 import {createCityMemoryLab} from './city-memory-lab.mjs';
+import {createBeadLab} from './bead-lab.mjs';
 import {createCascadeLab} from './cascade-lab.mjs';
 import {models,Surface,statistics,measurement,fit} from './simulation.mjs';
 import {icon,brand} from './icons.mjs';
@@ -10,7 +11,7 @@ import {autoRange,drawPlot,measures,fmt} from './charts.mjs';
 import {library,guide,sourceLink} from './guide.mjs';
 const $=id=>document.getElementById(id);
 const subjects={interfaces:['Growing interfaces','waves'],city:['The viscoelastic city','city'],branching:['Branching networks','branches'],soc:['Self-organized criticality','pile']};
-const subjectLabs={city:createCityMemoryLab,branching:createCascadeLab,soc:createCascadeLab};
+const subjectLabs={city:createCityMemoryLab,branching:createBeadLab,soc:createCascadeLab};
 let subject='interfaces', subjectLab=null, interfaceReady=false;
 const pages={studio:['Simulation studio','lab'],analysis:['Analysis tools','chart'],guide:['Field guide','book']};
 const speeds=[.25,.5,1,2,4,16];
