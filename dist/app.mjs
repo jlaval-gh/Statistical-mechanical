@@ -1,5 +1,6 @@
 import {renderEnsemble} from './ensemble-view.mjs';
 import {appendEnsembleExport} from './ensemble-fits.mjs';
+import {createCityMemoryLab} from './city-memory-lab.mjs';
 import {createCascadeLab} from './cascade-lab.mjs';
 import {models,Surface,statistics,measurement,fit} from './simulation.mjs';
 import {icon,brand} from './icons.mjs';
@@ -8,8 +9,9 @@ import {mountTrafficMap,advanceOneHop} from './traffic-mapping.mjs';
 import {autoRange,drawPlot,measures,fmt} from './charts.mjs';
 import {library,guide,sourceLink} from './guide.mjs';
 const $=id=>document.getElementById(id);
-const subjects={interfaces:['Growing interfaces','waves'],branching:['Branching networks','branches'],soc:['Self-organized criticality','pile']};
-let subject='interfaces', cascade=null, interfaceReady=false;
+const subjects={interfaces:['Growing interfaces','waves'],city:['The viscoelastic city','city'],branching:['Branching networks','branches'],soc:['Self-organized criticality','pile']};
+const subjectLabs={city:createCityMemoryLab,branching:createCascadeLab,soc:createCascadeLab};
+let subject='interfaces', subjectLab=null, interfaceReady=false;
 const pages={studio:['Simulation studio','lab'],analysis:['Analysis tools','chart'],guide:['Field guide','book']};
 const speeds=[.25,.5,1,2,4,16];
 let page='studio',sim=new Surface(),running=!matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -68,7 +70,7 @@ function transport(){
 function view(id,scroll=true){
  page=id;const isInterface=subject==='interfaces';document.body.classList.toggle('analysis-only',id==='analysis');
  $('studio').hidden=!isInterface||id!=='studio';$('analytics').hidden=!isInterface||id==='guide';$('guide-page').hidden=!isInterface||id!=='guide';
- $('cascade-page').hidden=isInterface;cascade?.view(id);
+ $('cascade-page').hidden=isInterface;subjectLab?.view(id);
  $('place').textContent=pages[id][0];document.title=(isInterface?models[sim.model].name:subjects[subject][0])+' · '+pages[id][0]+' · Strata Lab';
  menu(false);nav();if(scroll)window.scrollTo(0,0);sceneDirty=tabDirty=true;if(isInterface){refresh();if(comparison)renderComparison();}
 }
@@ -150,12 +152,12 @@ function followLocation(first=false){
  if($('viewport').classList.contains('expanded'))document.querySelector('[data-action="expand"]').click();
  const [rawPage,rawModel]=location.hash.slice(1).split('/');
  const model=Object.hasOwn(models,rawModel)?rawModel:'snow',dest=Object.hasOwn(pages,rawPage)?rawPage:'studio';
- const nextSubject=['branching','soc'].includes(rawModel)?rawModel:'interfaces';
+ const nextSubject=Object.hasOwn(subjectLabs,rawModel)?rawModel:'interfaces';
  const changed=nextSubject!==subject;
  if(changed){
    cancelComparison();
-   cascade?.destroy();cascade=null;subject=nextSubject;
-   if(subject!=='interfaces')cascade=createCascadeLab($('cascade-page'),subject);
+   subjectLab?.destroy();subjectLab=null;subject=nextSubject;
+   if(subject!=='interfaces')subjectLab=subjectLabs[subject]($('cascade-page'),subject);
  }
  if(subject==='interfaces'&&(!interfaceReady||model!==sim.model))initialize(model,true);
  view(dest,!first);

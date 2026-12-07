@@ -1,0 +1,25 @@
+.city-analysis{display:grid;gap:16px;margin:18px 0;min-width:0}
+.cma-panel{padding:clamp(15px,2vw,25px)}
+.cma-panel h2{font-size:clamp(20px,2.1vw,27px)}
+.cma-panel p,.cma-panel summary,.cma-panel table,.cma-panel label,.cma-panel dl{font-size:14px}
+.cma-intro{max-width:80ch;margin:6px 0 16px}
+.cma-layout{display:grid;grid-template-columns:minmax(0,1.9fr) minmax(225px,1fr);align-items:center;gap:clamp(18px,3vw,42px)}
+.cma-plot{display:block;width:100%;height:235px;overflow:visible}
+.cma-plot text{font:12px var(--plot-font,"Instrument Sans",sans-serif);fill:#455b61}
+.cma-scrubbable{cursor:crosshair}
+.cma-legend{display:flex;gap:4px 13px;flex-wrap:wrap;font-size:12px;line-height:1.4;color:var(--muted);margin:6px 0}
+.cma-legend span{display:inline-flex;align-items:center;gap:5px}
+.cma-legend i{display:inline-block;width:17px;border-top:2px solid var(--line)}
+.cma-read{border-left:1px solid var(--rule);padding-left:clamp(15px,2.2vw,28px)}
+.cma-read h3{margin:0 0 9px}.cma-read table{width:100%;border-collapse:collapse;margin:12px 0}
+.cma-read th,.cma-read td{text-align:right;padding:6px 0 6px 8px}
+.cma-read tr>*:first-child{text-align:left;padding-left:0}
+.cma-read thead th{font-size:12px;color:var(--muted);font-weight:500;border-bottom:1px solid var(--rule)}
+.cma-read tbody tr:first-child th{color:#087468}.cma-read tbody tr:last-child th{color:#99472a}
+.cma-gap{margin-top:6px}.cma-gap b{color:var(--ink)}.cma-result{margin-top:19px;max-width:79ch}
+.cma-notes{border-top:1px solid var(--rule);margin-top:15px;padding-top:12px}.cma-notes summary{font-weight:600}
+.cma-notes p{margin-top:7px;max-width:78ch}
+.cma-probe{display:grid;grid-template-columns:1fr auto;align-items:center;gap:6px}
+.cma-probe input{grid-column:1/-1;width:100%;margin:0}.cma-probe output{color:var(--muted)}
+.cma-sample-readings{display:grid;margin:8px 0;gap:3px}.cma-sample-readings div{display:flex;justify-content:space-between;gap:6px}.cma-sample-readings dd{margin:0;font-weight:600}.cma-export,.cma-use{margin-top:13px}
+@media(max-width:760px){.cma-layout{grid-template-columns:minmax(0,1fr);gap:12px}.cma-read{border-left:none;border-top:1px solid var(--rule);padding:14px 0 0}.cma-panel h2{font-size:22px}.cma-legend{font-size:12px}}

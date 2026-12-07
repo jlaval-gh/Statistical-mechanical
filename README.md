@@ -6,6 +6,7 @@ Strata Lab is a browser-based collection of simulations and analysis tools for c
 | --- | --- |
 | [Growing interfaces](https://jlaval-gh.github.io/Statistical-mechanical/#studio/snow) | Compare snow, ballistic deposition, traffic, restricted growth and crystal terraces with surface relaxation and independent deposition. Measure growth, spatial roughness and finite-size scaling. |
 | [Traffic flow](https://jlaval-gh.github.io/Statistical-mechanical/#studio/traffic) | Expand the road and height profile, follow one car across a detector and measure the corresponding height change. |
+| [The viscoelastic city](https://jlaval-gh.github.io/Statistical-mechanical/#studio/city) | Drive a city and a material through the same rush hour. Compare two moments with equal accumulation, then measure the throughput loop and its Deborah-number loss peak. |
 | [Branching networks](https://jlaval-gh.github.io/Statistical-mechanical/#studio/branching) | Follow an interruption through bridge-support and drainage dependency trees. Vary the branching ratio and estimate survival, avalanche and cutoff exponents from seeded ensembles. |
 | [Self-organized criticality](https://jlaval-gh.github.io/Statistical-mechanical/#studio/soc) | Drive an open-boundary stochastic sandpile. Compare avalanche sizes, durations and areas across lattice sizes. |
 

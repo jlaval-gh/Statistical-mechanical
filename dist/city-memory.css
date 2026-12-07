@@ -1,0 +1,26 @@
+.city-lab{--city-warm:#ac522d;--city-line:#cfdddd}
+.city-lab>.intro p{max-width:78ch}
+.city-controls{margin:14px 0 20px;overflow:hidden}
+.city-transport{display:flex;align-items:center;gap:9px;padding:16px 20px}
+.city-transport>.primary{min-width:80px}.city-transport>.secondary{padding-inline:11px}
+.city-scrub{flex:1;min-width:0;margin:0 15px 0 9px}
+.city-scrub label,.city-stops{display:flex;align-items:center;justify-content:space-between}
+.city-scrub label{font-size:14px;font-weight:650}
+.city-scrub output,.city-stops{font-size:13px;font-weight:450;color:var(--muted)}
+.city-scrub input{width:100%;margin:4px 0 1px;display:block}
+.city-parameters{display:flex;flex-wrap:wrap;gap:12px 22px;align-items:end;padding:12px 20px 16px;border-top:1px solid var(--rule);background:#f9fbfa}
+.city-parameters label,.city-ratio>span{font-weight:550;color:var(--muted);font-size:13px}
+.city-parameters label>span,.city-parameters select{display:flex;margin-top:5px;align-items:center;gap:6px}
+.city-parameters input{width:82px;font-size:14px}.city-parameters select{display:block;font-size:14px}
+.city-ratio{align-self:center;margin-left:auto}.city-ratio strong{display:block;font-size:19px;font-weight:650;letter-spacing:-.025em;color:var(--deep)}
+.city-ratio a{display:inline-block;margin-top:2px;font-size:13px}
+.city-compare:disabled{cursor:default}
+.city-guide{max-width:900px;padding:clamp(16px,2.4vw,28px);font-size:15px}
+.city-guide h2{margin-bottom:8px}.city-guide h3{margin:21px 0 6px}
+.city-guide p{max-width:76ch}.city-guide table{border-collapse:collapse;width:100%;margin:18px 0;text-align:left;font-size:14px}
+.city-guide th,.city-guide td{border-bottom:1px solid var(--rule);padding:9px 8px 9px 0;vertical-align:top}
+.city-guide th{color:var(--deep)}
+.city-guide details{border-top:1px solid var(--rule);padding-top:13px;margin-top:16px}.city-guide summary{font-weight:600}
+.city-guide details p{margin-top:9px}.city-equation{line-height:1.9;color:var(--ink)}
+@media(max-width:760px){.city-transport{flex-wrap:wrap;gap:7px;padding:12px}.city-scrub{order:-1;flex:1 1 100%;margin:0 0 6px}.city-compare{margin-left:auto}.city-parameters{padding:12px;gap:10px 16px}.city-ratio{margin-left:0}}
+@media(max-width:480px){.city-parameters{display:grid;grid-template-columns:1fr 1fr}.city-parameters label:first-child{grid-row:1;grid-column:1}.city-parameters select{max-width:100%;width:100%}.city-ratio{grid-row:1;grid-column:2}.city-parameters input{width:72px}}

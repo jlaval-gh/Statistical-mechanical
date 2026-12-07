@@ -1,4 +1,5 @@
 const paths={
+ city:'<path d="M2 20h20M4 20V9h5v11m1 0V4h6v16m1 0v-8h4v8M12.7 7v2m0 3v2M6.5 12v2"/>',
  branches:'<path d="M12 4v5M5 15v-5h14v5"/><circle cx="12" cy="4" r="2"/><circle cx="5" cy="18" r="3"/><circle cx="19" cy="18" r="3"/>',
  pile:'<path d="M2 19h20M5 18l5-7 3 3 3-5 5 9"/><circle cx="12" cy="5" r="2"/>',
  grid:'<rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/>',

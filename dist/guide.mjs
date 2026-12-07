@@ -1,4 +1,5 @@
 export const sources={
+ magnetic:['Rao, Krishnamurthy & Pandit · Magnetic hysteresis','How an imposed magnetic field and the response of a spin system trace a history-dependent loop.','https://doi.org/10.1103/PhysRevB.42.856'],
  branching:['Radicchi et al. · Critical avalanches on networks','Avalanche sizes, durations and scaling relations for branching-like activity on networks.','https://doi.org/10.1103/PhysRevResearch.2.033171'],
  branchsize:['Garcia-Millan, Font-Clos & Corral · Finite-size scaling of survival','Survival to a finite depth for Galton–Watson processes with finite offspring variance.','https://doi.org/10.1103/PhysRevE.91.042122'],
  manna:['Huynh, Pruessner & Chew · Abelian Manna sandpiles','Finite-size scaling of avalanche sizes, areas and durations on one- and two-dimensional lattices.','https://arxiv.org/abs/1106.0406'],
